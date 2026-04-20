@@ -1,0 +1,4 @@
+biopython
+h5py
+tqdm
+requests

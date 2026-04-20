@@ -1,0 +1,99 @@
+# ──────────────────────────────────────────────
+# RNA Pipeline — .gitignore
+# ──────────────────────────────────────────────
+
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+
+# ── Virtual environments ──────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebooks ─────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── Dataset & model files (large binaries) ───
+# HDF5 dataset — regenerate with run_pipeline.py
+rna_dataset.h5
+
+# Trained Keras models
+*.keras
+*.h5
+!requirements.txt        # keep requirements
+
+# ── PDB data directory ────────────────────────
+# PDB files are downloaded at runtime from RCSB
+data/*.pdb
+
+# ── Generated outputs ─────────────────────────
+rna_results.png
+rna_composer_input.fasta
+checkpoint.json
+
+# ── IDE and editor files ──────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── OS files ──────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Logs ──────────────────────────────────────
+*.log
+logs/
+*.out
+
+# ── TensorFlow / Keras cache ──────────────────
+tensorflow_datasets/
+.keras/
+
+# ── Test and coverage ─────────────────────────
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ── Compiled files ────────────────────────────
+*.so
+*.dll
+*.dylib
+
+# ── Postscript / SVG outputs ──────────────────
+*.ps
+*.svg
+
+# ── Web app specifics ─────────────────────────
+node_modules/
+.npm
